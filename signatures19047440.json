@@ -141,7 +141,7 @@
         "tissue": "blood",
         "time_point": 3
       },
-      "experiment_type": "Microarray",
+      "experiment_type": "DNA microarray",
       "response_component": [
         {
           "type": "gene",
@@ -355,7 +355,7 @@
         "tissue": "blood",
         "time_point": 4
       },
-      "experiment_type": "Microarray",
+      "experiment_type": "DNA microarray",
       "response_component": [
         {
           "type": "gene",
@@ -859,7 +859,7 @@
         "tissue": "blood",
         "time_point": 5
       },
-      "experiment_type": "Microarray",
+      "experiment_type": "DNA microarray",
       "response_component": [
         {
           "type": "gene",
@@ -1056,7 +1056,7 @@
         "tissue": "blood",
         "time_point": 6
       },
-      "experiment_type": "Microarray",
+      "experiment_type": "DNA microarray",
       "response_component": [
         {
           "type": "gene",
@@ -1147,7 +1147,7 @@
         "tissue": "blood",
         "time_point": 7
       },
-      "experiment_type": "Microarray",
+      "experiment_type": "DNA microarray",
       "response_component": [
         {
           "type": "gene",
@@ -1199,7 +1199,7 @@
         "tissue": "blood",
         "time_point": 8
       },
-      "experiment_type": "Microarray",
+      "experiment_type": "DNA microarray",
       "response_component": [
         {
           "type": "gene",
