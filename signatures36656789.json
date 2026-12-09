@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PV7260",
+      "arm_event_id": "PV7260_blood",
       "event_type": "specimen collection",
       "event_subtype": "baseline blood collection",
       "earliest_start": 0,
@@ -23,7 +23,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE1393_01",
+      "arm_event_id": "PE1393_01",
       "evnt_type": "vaccination",
       "event_subtype": "2018/2019 seasonal trivalent influenza vaccination",
       "earliest_start": 0,
@@ -32,7 +32,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PV7261",
+      "arm_event_id": "PV7261_blood",
       "event_type": "specimen collection",
       "event_subtype": "day 2 follow-up blood collection",
       "earliest_start": 2,
@@ -41,7 +41,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PV7262",
+      "arm_event_id": "PV7262_blood",
       "event_type": "specimen collection",
       "event_subtype": "day 7 follow-up blood collection",
       "earliest_start": 7,
@@ -50,7 +50,7 @@
     },
     {
       "id": 4,
-      "planned_event_id": "PV7263",
+      "arm_event_id": "PV7263_blood",
       "event_type": "specimen collection",
       "event_subtype": "day 28 follow-up blood collection",
       "earliest_start": 28,
@@ -59,7 +59,7 @@
     },
     {
       "id": 5,
-      "planned_event_id": "PV7264",
+      "arm_event_id": "PV7264_blood",
       "event_type": "specimen collection",
       "event_subtype": "day 70 follow-up blood collection",
       "earliest_start": 70,

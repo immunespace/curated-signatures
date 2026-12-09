@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE6848",
+      "arm_event_id": "PE6848",
       "event_type": "study enrollment",
       "event_subtype": "enrollment",
       "earliest_start": 0,
@@ -23,7 +23,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PV6848",
+      "arm_event_id": "PV6848_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 0,
@@ -32,7 +32,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PE6849",
+      "arm_event_id": "PE6849",
       "event_type": "vaccination",
       "event_subtype": "Intramuscular MenACWY-CRM",
       "earliest_start": 0,
@@ -41,7 +41,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PE6850",
+      "arm_event_id": "PE6850",
       "event_type": "vaccination",
       "event_subtype": "Intramuscular MenACWY-PS",
       "earliest_start": 0,
@@ -50,7 +50,7 @@
     },
     {
       "id": 4,
-      "planned_event_id": "PE6851",
+      "arm_event_id": "PE6851",
       "event_type": "vaccination",
       "event_subtype": "Subcutaneous MenACWY-PS",
       "earliest_start": 0,
@@ -59,7 +59,7 @@
     },
     {
       "id": 5,
-      "planned_event_id": "PE6852",
+      "arm_event_id": "PE6852",
       "event_type": "vaccination",
       "event_subtype": "One-fifth dose intramuscular MenACWY-PS",
       "earliest_start": 0,
@@ -68,7 +68,7 @@
     },
     {
       "id": 6,
-      "planned_event_id": "PV6849",
+      "arm_event_id": "PV6849_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 7,
@@ -77,7 +77,7 @@
     },
     {
       "id": 7,
-      "planned_event_id": "PV6850",
+      "arm_event_id": "PV6850_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 21,
@@ -86,7 +86,7 @@
     },
     {
       "id": 8,
-      "planned_event_id": "PE6853",
+      "arm_event_id": "PE6853",
       "event_type": "vaccination",
       "event_subtype": "intramuscular MenACWY-CRM",
       "earliest_start": 28,
@@ -95,7 +95,7 @@
     },
     {
       "id": 9,
-      "planned_event_id": "PV6851",
+      "arm_event_id": "PV6851_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 28,
@@ -104,7 +104,7 @@
     },
     {
       "id": 10,
-      "planned_event_id": "PV6852",
+      "arm_event_id": "PV6852_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 35,
@@ -113,7 +113,7 @@
     },
     {
       "id": 11,
-      "planned_event_id": "PV6853",
+      "arm_event_id": "PV6853_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 49,
@@ -122,7 +122,7 @@
     },
     {
       "id": 12,
-      "planned_event_id": "PV6854",
+      "arm_event_id": "PV6854_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 56,

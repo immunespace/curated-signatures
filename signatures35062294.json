@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PV1995_01",
+      "arm_event_id": "PE1995_01",
       "event_type": "occurrence of infectious disease",
       "event_subtype": "Dengue fever onset",
       "earliest_start": 0,
@@ -23,7 +23,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PV10996",
+      "arm_event_id": "PV10996_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 4,

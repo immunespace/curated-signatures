@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE2618_02",
+      "arm_event_id": "PE2618_02",
       "event_type": "documented exposure without evidence for disease",
       "event_subtype": "in utero COVID-19 exposure",
       "earliest_start": -40,
@@ -24,7 +24,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE2618_03",
+      "arm_event_id": "PE2618_03",
       "event_type": "birth",
       "event_subtype": "end of gestation",
       "earliest_start": 0,
@@ -33,7 +33,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PE2618_04",
+      "arm_event_id": "PE2618_04",
       "event_type": "physical examination",
       "event_subtype": "recording of weight, height and BMI",
       "earliest_start": 2,
@@ -42,7 +42,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PE2618_05",
+      "arm_event_id": "PE2618_05",
       "event_type": "physical examination",
       "event_subtype": "recording of weight, height and BMI",
       "earliest_start": 6,
@@ -51,7 +51,7 @@
     },
     {
       "id": 4,
-      "planned_event_id": "PE2618_06",
+      "arm_event_id": "PE2618_06",
       "event_type": "physical examination",
       "event_subtype": "recording of weight, height and BMI",
       "earliest_start": 12,

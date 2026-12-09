@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE1596_01",
+      "arm_event_id": "PE1596_01",
       "event_type": "no exposure",
       "event_subtype": "Mycobacterium tuberculosis variant bovis BCG",
       "earliest_start": -1,
@@ -23,7 +23,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE1596_02",
+      "arm_event_id": "PE1596_02",
       "event_type": "study enrollment",
       "earliest_start": 0,
       "time_unit": "day",
@@ -31,7 +31,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PV8674",
+      "arm_event_id": "PV8674_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 0,

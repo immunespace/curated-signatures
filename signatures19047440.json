@@ -19,7 +19,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE1289_01",
+      "arm_event_id": "PE1289_01",
       "event_type": "study enrollment",
       "event_subtype": "study inclusion",
       "earliest_start": 0,
@@ -28,7 +28,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PV6743",
+      "arm_event_id": "PV6743_blood",
       "event_type": "specimen collection",
       "event_subtype": "baseline blood draw",
       "earliest_start": 0,
@@ -37,7 +37,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PE1289_02",
+      "arm_event_id": "PE1289_02",
       "event_type": "vaccination",
       "event_subtype": "subcutaneous injection of 17D-204 live-attenuated YF-VAX",
       "earliest_start": 0,
@@ -46,7 +46,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PV6744",
+      "arm_event_id": "PV6744_blood",
       "event_type": "specimen collection",
       "event_subtype": "Blood draw day 3",
       "earliest_start": 3,
@@ -55,7 +55,7 @@
     },
     {
       "id": 4,
-      "planned_event_id": "PV6745",
+      "arm_event_id": "PV6745_blood",
       "event_type": "specimen collection",
       "event_subtype": "Blood draw day 7",
       "earliest_start": 7,
@@ -64,7 +64,7 @@
     },
     {
       "id": 5,
-      "planned_event_id": "PV6746",
+      "arm_event_id": "PV6746_blood",
       "event_type": "specimen collection",
       "event_subtype": "Blood draw day 10",
       "earliest_start": 10,
@@ -73,7 +73,7 @@
     },
     {
       "id": 6,
-      "planned_event_id": "PV6747",
+      "arm_event_id": "PV6747_blood",
       "event_type": "specimen collection",
       "event_subtype": "Blood draw day 14",
       "earliest_start": 14,
@@ -82,7 +82,7 @@
     },
     {
       "id": 7,
-      "planned_event_id": "PV6748",
+      "arm_event_id": "PV6748_blood",
       "event_type": "specimen collection",
       "event_subtype": "Blood draw day 28",
       "earliest_start": 28,
@@ -91,7 +91,7 @@
     },
     {
       "id": 8,
-      "planned_event_id": "PV6749",
+      "arm_event_id": "PV6749_blood",
       "event_type": "specimen collection",
       "event_subtype": "Blood draw day 60",
       "earliest_start": 60,

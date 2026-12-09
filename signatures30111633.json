@@ -19,7 +19,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE1389_01",
+      "arm_event_id": "PE1389_01",
       "event_type": "death",
       "event_subtype": "brain death",
       "earliest_start": 0,
@@ -28,7 +28,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PV7249",
+      "arm_event_id": "PV7249_blood",
       "event_type": "study enrollment",
       "event_subtype": "admission",
       "earliest_start": 0,
@@ -37,7 +37,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PE1389_02",
+      "arm_event_id": "PE1389_02",
       "event_type": "specimen collection",
       "event_subtype": "tissues collection at the time of organ acquisition for clinical transplantation",
       "earliest_start": 0,

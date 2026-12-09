@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE1654_01",
+      "arm_event_id": "PE1654_01",
       "event_type": "study enrollment",
       "event_subtype": "enrollment",
       "earliest_start": 0,
@@ -23,7 +23,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE1654_02",
+      "arm_event_id": "PE1654_02",
       "event_type": "death",
       "event_subtype": "brain death",
       "earliest_start": 0,
@@ -32,7 +32,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PV8917",
+      "arm_event_id": "PV8917_lung",
       "event_type": "specimen collection",
       "event_subtype": "tissue donation",
       "earliest_start": 1,
@@ -41,7 +41,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PV8918",
+      "arm_event_id": "PV8918_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood donation",
       "earliest_start": 1,

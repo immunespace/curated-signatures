@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PV12048",
+      "arm_event_id": "PV12048_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 0,
@@ -22,7 +22,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE2189_02",
+      "arm_event_id": "PE2189_02",
       "event_type": "vaccination",
       "event_subtype": "Pfizer-BioNTech mRNA vaccine (BNT162b2) vaccination",
       "earliest_start": 0,
@@ -31,7 +31,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PV12082",
+      "arm_event_id": "PV12082_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 2,
@@ -39,7 +39,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PV12051",
+      "arm_event_id": "PV12051_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 21,
@@ -47,7 +47,7 @@
     },
     {
       "id": 4,
-      "planned_event_id": "PV12662",
+      "arm_event_id": "PV12662_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 23,
@@ -55,7 +55,7 @@
     },
     {
       "id": 5,
-      "planned_event_id": "PV12049",
+      "arm_event_id": "PV12049_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 1,
@@ -63,7 +63,7 @@
     },
     {
       "id": 6,
-      "planned_event_id": "PV12052",
+      "arm_event_id": "PV12052_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 22,

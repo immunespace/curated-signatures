@@ -19,7 +19,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE1373_01",
+      "arm_event_id": "PE1373_01",
       "event_type": "study enrollment",
       "event_subtype": "study inclusion",
       "earliest_start": 0,
@@ -28,7 +28,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE1373_02",
+      "arm_event_id": "PE1373_02",
       "event_type": "vaccination",
       "event_subtype": "rVSV ZEBOV Ebola vaccination",
       "earliest_start": 0,
@@ -37,7 +37,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PV7185",
+      "arm_event_id": "PV7185_blood",
       "event_type": "specimen collection",
       "event_subtype": "Baseline blood collection",
       "earliest_start": 0,
@@ -46,7 +46,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PV7186",
+      "arm_event_id": "PV7186_blood",
       "event_type": "specimen collection",
       "event_subtype": "Day 1 blood collection",
       "earliest_start": 1,
@@ -55,7 +55,7 @@
     },
     {
       "id": 4,
-      "planned_event_id": "PV7187",
+      "arm_event_id": "PV7187_blood",
       "event_type": "specimen collection",
       "event_subtype": "Day 3 blood collection",
       "earliest_start": 1,

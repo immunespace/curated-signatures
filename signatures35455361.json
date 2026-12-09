@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE1991_01",
+      "arm_event_id": "PE1991_01",
       "event_type": "exposure to infectious agent",
       "event_subtype": "Dengue virus",
       "earliest_start": -14,
@@ -24,7 +24,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE1991_02",
+      "arm_event_id": "PE1991_02",
       "event_type": "occurrence of infectious disease",
       "event_subtype": "dengue hemorrhagic fever; fever onset",
       "earliest_start": 0,
@@ -34,7 +34,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PV10987",
+      "arm_event_id": "PV10987_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood",
       "earliest_start": 1,
