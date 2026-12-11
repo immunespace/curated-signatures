@@ -148,7 +148,6 @@
         "time_point": 0
       },
       "experiment_type": "assessment",
-      "experiment_time_point": 0,
       "response_component": [
         {
           "type": "weight",
@@ -190,7 +189,6 @@
         "time_point": 4
       },
       "experiment_type": "assessment",
-      "experiment_time_point": 4,
       "response_component": [
         {
           "type": "weight",
@@ -232,7 +230,6 @@
         "time_point": 4
       },
       "experiment_type": "assessment",
-      "experiment_time_point": 4,
       "response_component": [
         {
           "type": "weight",

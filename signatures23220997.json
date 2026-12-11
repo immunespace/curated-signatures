@@ -127,7 +127,6 @@
         "time_point": 0
       },
       "experiment_type": "RNA sequencing assay",
-      "experiment_time_point": 0,
       "response_component": [
         {
           "type": "gene",
@@ -177,7 +176,6 @@
         "time_point": 0
       },
       "experiment_type": "RNA sequencing assay",
-      "experiment_time_point": 0,
       "response_component": [
         {
           "type": "gene",

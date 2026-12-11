@@ -116,7 +116,6 @@
         "time_point": 3
       },
       "experiment_type": "Bio-Plex Luminex-200 (Bio-Rad)",
-      "experiment_time_point": 3,
       "response_component": [
         {
           "type": "protein",
@@ -158,7 +157,6 @@
         "time_point": 4
       },
       "experiment_type": "Bio-Plex Luminex-200 (Bio-Rad)",
-      "experiment_time_point": 4,
       "response_component": [
         {
           "type": "protein",
@@ -191,7 +189,6 @@
         "time_point": 3
       },
       "experiment_type": "Next Generation RNA sequencing",
-      "experiment_time_point": 3,
       "response_component": [
         {
           "type": "gene",

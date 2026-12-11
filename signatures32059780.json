@@ -100,7 +100,6 @@
         "cell_population_id": "CL:0000938"
       },
       "experiment_type": "Flow cytometry assay",
-      "experiment_time_point": 1,
       "response_component": [
         {
           "type": "gene",
