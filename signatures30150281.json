@@ -19,7 +19,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE1288_01",
+      "arm_event_id": "PE1288_01",
       "event_type": "occurrence of infectious disease",
       "event_subtype": "CHIKV symptom onset",
       "earliest_start": 0,
@@ -28,7 +28,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PV6742",
+      "arm_event_id": "PV6742_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw acute disease stage",
       "earliest_start": 2,
@@ -38,7 +38,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PV6870",
+      "arm_event_id": "PV6870_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw convalescent disease stage",
       "earliest_start": 14,

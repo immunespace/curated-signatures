@@ -19,7 +19,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PV2259",
+      "arm_event_id": "PV2259_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood",
       "earliest_start": 0,

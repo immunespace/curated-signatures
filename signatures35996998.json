@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PV10967",
+      "arm_event_id": "PV10967_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 0,
@@ -23,7 +23,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE1968_04",
+      "arm_event_id": "PE1968_04",
       "event_type": "vaccination",
       "event_subtype": "2010-2011 and 2011-2012 seasonal influenza vaccination",
       "earliest_start": 0,
@@ -32,7 +32,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PV10968",
+      "arm_event_id": "PV10968_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 2,
@@ -41,7 +41,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PV10969",
+      "arm_event_id": "PV10969_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 7,
@@ -50,7 +50,7 @@
     },
     {
       "id": 4,
-      "planned_event_id": "PV10970",
+      "arm_event_id": "PV10970_blood",
       "event_type": "specimen collection",
       "event_subtype": "peripheral blood draw",
       "earliest_start": 28,

@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE1640_01",
+      "arm_event_id": "PE1640_01",
       "event_type": "no exposure",
       "event_subtype": "COVID-19; DOID:0080600",
       "earliest_start": 0,
@@ -23,7 +23,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE1640_02",
+      "arm_event_id": "PE1640_02",
       "event_type": "occurrence of infectious disease",
       "event_subtype": "COVID-19; DOID:0080600",
       "earliest_start": -36,
@@ -33,7 +33,7 @@
     },
     {
       "id": 2,
-      "planned_event_id": "PE1640_03",
+      "arm_event_id": "PE1640_03",
       "event_type": "study enrollment",
       "event_subtype": "study inclusion",
       "earliest_start": 0,
@@ -42,7 +42,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PV8870",
+      "arm_event_id": "PV8870_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 0,
@@ -51,7 +51,7 @@
     },
     {
       "id": 4,
-      "planned_event_id": "PV8871",
+      "arm_event_id": "PV8871_blood",
       "event_type": "specimen collection",
       "event_subtype": "blood draw",
       "earliest_start": 0,

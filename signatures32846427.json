@@ -14,7 +14,7 @@
   "time_point": [
     {
       "id": 0,
-      "planned_event_id": "PE1648_01",
+      "arm_event_id": "PE1648_01",
       "event_type": "occurrence of infectious disease",
       "event_subtype": "Sars-CoV-2 symptom onset",
       "earliest_start": -19,
@@ -23,7 +23,7 @@
     },
     {
       "id": 1,
-      "planned_event_id": "PE1648_02",
+      "arm_event_id": "PE1648_02",
       "event_type": "hospitalization",
       "event_subtype": "hospitalization",
       "earliest_start": 0,
@@ -32,7 +32,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PE1648_03",
+      "arm_event_id": "PE1648_03",
       "event_type": "study enrollment",
       "event_subtype": "study inclusion",
       "earliest_start": 0,
@@ -41,7 +41,7 @@
     },
     {
       "id": 3,
-      "planned_event_id": "PV8901",
+      "arm_event_id": "PV8901",
       "event_type": "physical examination",
       "event_subtype": "baseline visit",
       "earliest_start": 0,
